@@ -1,0 +1,6 @@
+{
+  "name": "Soulgate: Eastern Front",
+  "description": "High-performance tactical browser RTS featuring combined arms combat, authentic battlefield simulation, and pilotable FPV drone warfare across Eastern European theaters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
